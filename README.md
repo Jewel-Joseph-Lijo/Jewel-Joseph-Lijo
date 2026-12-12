@@ -1,5 +1,6 @@
 # 💫 About Me:
-I'm currently learning Data Science and AI.<br>Portfolio Website: https://jewel-joseph-lijo.github.io/Portfolio_Website/
+I'm currently learning Data Science and AI.
+<br>Portfolio Website: https://jewel-joseph-lijo.github.io/Portfolio_Website/
 
 
 ## 🌐 Socials:
